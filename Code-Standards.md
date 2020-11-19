@@ -28,7 +28,7 @@ All redux-files are stored in the "store"-folder. Each page that uses redux has 
 "pageName"Reducer.ts contains the reducer, its interface, and initialState.
 
 ## Tests:
-All tests are placed inside the folder "__tests__". The test files should have the same name as the file it tests + .test.ts (Example: interfaces.test.ts).
+All tests are placed inside the folder "\_\_tests\_\_". The test files should have the same name as the file it tests + .test.ts (Example: interfaces.test.ts).
 All tests should be wrapped in a "describe".
 All functions should be unit tested, and all components should be snapshot tested. ."
 
